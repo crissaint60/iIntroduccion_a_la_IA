@@ -1,0 +1,55 @@
+Contexto académico
+
+Soy estudiante de segundo semestre de la carrera de Desarrollo de Software (Nivel 2), cursando las siguientes materias: Introducción a la Inteligencia Artificial, Fundamentos de Programación Orientada a Objetos (POO), Fundamentos de Programación, Estructura de Datos y Base de Datos I.
+
+
+
+Objetivo del ejercicio (UTILIZA EL SILLABUS DE LA MATEIA DE INTORIDUVVION A LA IA)
+
+Desarrollar un programa en Python que resuelva el problema clásico de las Torres de Hanoi, aplicando los conocimientos adquiridos en las materias mencionadas, y documentar todo el proceso de análisis y resolución.
+
+Requerimientos específicos
+
+Implementación del algoritmo
+Construir un programa en Python que resuelva las Torres de Hanoi para "n" discos.
+Aplicar principios de Programación Orientada a Objetos (clases, métodos, encapsulamiento) en el diseño de la solución.
+Utilizar estructuras de datos adecuadas (por ejemplo, pilas/stacks) para representar las torres y el movimiento de los discos.
+Análisis del algoritmo
+Analizar y explicar cuál es el algoritmo más eficiente para resolver este problema (recursivo vs. iterativo).
+Justificar la elección con base en complejidad algorítmica (notación Big O), aplicando conceptos de Introducción a la Inteligencia Artificial relacionados con búsqueda de soluciones y resolución de problemas.
+Documentación
+Elaborar un archivo PDF que documente todo el proceso de resolución, incluyendo:
+Planteamiento del problema
+Análisis de la solución (algoritmo elegido y justificación)
+Diagrama de flujo o pseudocódigo
+Explicación del código fuente
+Conclusiones
+
+
+al finalizar el diseño tine estas 5 cclaves y realiza cambios cuandose ha pertinente
+
+1. Cuestiona los requisitos: Pon nombre y apellido a cada regla o norma (claridad);
+ nunca aceptes un requisito solo porque "lo dijo un departamento, etc".
+
+2. Borra piezas o procesos: Si no estás añadiendo cosas de vuelta o tropezando con
+ la necesidad de volver a agregarlas, estás borrando muy poco.
+
+3. Simplifica y optimiza: Haz que el diseño sea más pequeño, eficiente o lógico.
+
+4. Acelera el ciclo: Haz todo más rápido, pero solo después de limpiar los pasos torpes.
+
+5. Automatiza: Deja que las máquinas o el software hagan el trabajo al final, nunca al principio
+
+Entregables
+Código fuente en Python (archivo .py), debidamente comentado, CON SU REDAM(COMO EJECUTAR Y SI SE NECESITA ALGUNA EXTENDSION, ETC.
+Documento en word; docxc descargable con el análisis y la documentación completa del proceso, para ello
+guiate en formatos que te ajunte (latex)
+
+
+===
+que quede elegante y bien presnetado (bien hecho es decir acorde a un
+trabajo simetrico las imagnes sin perder calidad para ello no comprimas imagenes
+y utiliza alta calidad), utiliza las normas apa (numeracion de cada titulo y subtitulo),para mejor
+comprendsion del lector
+al finalizar entregam,e el docsx 
+ADEMAS COMO REFERECIA TE ENVIO UN PDF DE UNA PRESENTACION BIEN HECHA DOCUMNETO BIEN HECHO
